@@ -12,7 +12,7 @@ const MetricCard: React.FC<MetricCardProps> = ({
   title, 
   value, 
   icon, 
-  gradient = 'from-blue-500 to-purple-500',
+  gradient: _gradient = 'from-blue-500 to-purple-500',
   subtitle 
 }) => {
   return (

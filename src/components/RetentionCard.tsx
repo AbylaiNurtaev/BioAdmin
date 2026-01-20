@@ -7,7 +7,7 @@ interface RetentionCardProps {
   day: number;
 }
 
-const RetentionCard: React.FC<RetentionCardProps> = ({ title, data, day }) => {
+const RetentionCard: React.FC<RetentionCardProps> = ({ title, data, day: _day }) => {
   const percentageColor = data.percentage >= 50 
     ? 'text-green-600' 
     : data.percentage >= 30 
